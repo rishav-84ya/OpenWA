@@ -1,14 +1,10 @@
-<div align="center">
+![Animated illustration of OpenWA](docs/project-motion.svg)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:087F35&height=220&section=header&text=OpenWA&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="OpenWA"/>
+# OpenWA · Fork notes
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=WhatsApp%20API;Integration;Documentation" alt="WhatsApp API | Integration | Documentation"/>
+This is Rishav Chaurasiya’s fork of [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA). The gateway and documentation below come from the upstream maintainers. Upstream badges describe their builds. Review the connection warnings before using any account.
 
-| **WhatsApp API** | **Integration** | **Documentation** |
-| :---: | :---: | :---: |
-| ![Project](https://img.shields.io/badge/PROJECT-000000?style=for-the-badge&labelColor=087F35) | ![Code](https://img.shields.io/badge/SOURCE-000000?style=for-the-badge&logo=github) | ![Lab](https://img.shields.io/badge/RISHAV-LAB-087F35?style=for-the-badge) |
-
-</div>
+[Local package scripts](package.json) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [License](LICENSE)
 
 ---
 
@@ -473,3 +469,11 @@ See [LICENSE](./LICENSE) for details.
 <sub>Made with ❤️ by <a href="https://github.com/rmyndharis">Yudhi Armyndharis</a> and the OpenWA Community</sub>
 
 </div>
+
+---
+
+<p align="center">
+  <a href="https://github.com/rishav-84ya"><img src="https://raw.githubusercontent.com/rishav-84ya/rishav-84ya/main/art/rishav.png" width="54" height="54" alt="Rishav Chaurasiya pixel portrait"></a><br>
+  <strong>Rishav Chaurasiya</strong><br>
+  <a href="https://github.com/rishav-84ya">Fork maintainer · @rishav-84ya</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya/OpenWA">Repository</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya?tab=repositories">All projects</a>
+</p>
